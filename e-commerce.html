@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>E-Commerce Portal</title>
+  <link rel="stylesheet" href="e-commerce.css">
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Products</a></li>
+      <li><a href="#">Contact Us</a></li>
+      <li><a href="#">About Us</a></li>
+    </ul>
+  </nav>
+
+  <section class="form-section">
+    <h2>User Registration</h2>
+    <form id="registerForm">
+      <input type="text" id="username" placeholder="Username" required>
+      <input type="email" id="email" placeholder="Email" required>
+      <input type="password" id="password" placeholder="Password" required>
+      <button type="submit">Register</button>
+    </form>
+    <p id="formMessage"></p>
+  </section>
+
+  <section class="products">
+    <h2>Featured Products</h2>
+    <div class="product-card">Smartphone XYZ</div>
+    <div class="product-card">Bluetooth Headphones</div>
+    <div class="product-card">Laptop Pro 15</div>
+  </section>
+
+  <section class="lists">
+    <h2>Your Wishlist</h2>
+    <ul>
+      <li>Smartwatch</li>
+      <li>Gaming Mouse</li>
+    </ul>
+
+    <h2>Your Orders</h2>
+    <ul>
+      <li>Order #1001 - Delivered</li>
+      <li>Order #1002 - In Transit</li>
+    </ul>
+  </section>
+
+  <script src="e.commerce.js"></script>
+</body>
+</html>
